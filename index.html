@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>馬場 拓海 / Takumi Bamba — Robotics Engineer</title>
-  <meta name="description" content="立命館大学ロボティクス学科の学生エンジニア、馬場拓海（Takumi Bamba）のポートフォリオ。回路設計から自動運転ソフトウェアまで一貫して自作。MAGP 第3回大会 OPENクラス優勝、RoboCup Junior 世界大会優勝。" />
+  <meta name="description" content="立命館大学ロボティクス学科の学生エンジニア、馬場拓海（Takumi Bamba）のポートフォリオ。回路設計から自動運転ソフトウェアまで一貫して自作。MAGP 第3回・第4回大会 OPENクラス優勝、RoboCup Junior 世界大会優勝。" />
   <meta name="author" content="Takumi Bamba" />
   <meta name="theme-color" content="#2563eb" />
 
@@ -906,9 +906,9 @@
           回路・基板から <span class="mono">firmware</span>、<span class="mono">autonomous software</span> まで、ロボットを一人で作りきるエンジニア。
         </p>
         <ul class="highlights reveal" data-delay="3" aria-label="主な実績">
+          <li class="highlight"><span class="medal">🥇</span><span><b>MAGP 第4回大会</b> OPENクラス 優勝 &amp; ベストラップ賞</span><span class="when">2026.11</span></li>
           <li class="highlight"><span class="medal">🥇</span><span><b>MAGP 第3回大会</b> OPENクラス 優勝</span><span class="when">2026.05</span></li>
           <li class="highlight"><span class="medal">🥇</span><span><b>RoboCup Junior Soccer Open</b> 世界大会 優勝</span><span class="when">2024</span></li>
-          <li class="highlight"><span class="medal blue">🏁</span><span><b>自動運転ミニカーバトル</b> 予選5位通過</span><span class="when">2026.11</span></li>
         </ul>
         <div class="hero-cta reveal" data-delay="4">
           <a href="#projects" class="btn btn-primary">制作物を見る →</a>
@@ -947,7 +947,7 @@
             現在は<strong>立命館大学 ロボティクス学科 3回生（BKC）</strong>。情報理工学部のプロジェクト団体<strong>Ri-one</strong>で、<strong>RoboCup SSL（Small Size League）</strong>のロボットを開発する<strong>SSL班の開発リーダー</strong>を務めています。
           </p>
           <p>
-            個人では自律走行ミニカー<strong>SURGE</strong>シリーズを開発。Mark.1 で<strong>MAGP 第3回大会 OPENクラス優勝</strong>、Mark.2 で<strong>自動運転ミニカーバトル 予選5位通過</strong>を果たしました。
+            個人では自律走行ミニカー<strong>SURGE</strong>シリーズを開発。Mark.1 で<strong>MAGP 第3回大会 OPENクラス優勝</strong>、Mark.2 で<strong>MAGP 第4回大会 OPENクラス優勝 &amp; ベストラップ賞</strong>、<strong>自動運転ミニカーバトル 予選5位通過</strong>を果たしました。また2026年6月には、Ri-one として<strong>RoboCup 2026 仁川大会（SSL DivA）</strong>に出場しました。
           </p>
           <p>
             「動くものを最後まで自分の手で作りきる」ことを大切にし、KiCadでの回路設計からSTM32ベアメタル、Pythonの上位システムまで横断的に開発します。将来は<strong>自動車産業でのR&amp;D・組み込み系エンジニア</strong>を志望しています。
@@ -989,7 +989,7 @@
           <img src="images/web/surge_mk2.jpg" alt="SURGE Mark.2 の車体（前方のライト点灯）" width="1280" height="960" loading="lazy" />
         </div>
         <div class="reveal" data-delay="1">
-          <div class="featured-news">🏁 2026.11 自動運転ミニカーバトル 予選5位通過</div>
+          <div class="featured-news">🥇 2026.11 MAGP 第4回大会 OPENクラス優勝 &amp; ベストラップ賞</div>
           <h3>SURGE Mark.2<small>In-wheel Direct-drive Autonomous Car</small></h3>
           <p class="featured-desc">
             10種類以上の自動運転の方式を1台に載せ、同じ車・同じ安全機構で比べられるように作った自律走行ミニカー。Raspberry Pi やカメラなどの既製品を除き、モータドライバからファームウェア、上位ソフト、GUI まで自作しています。
@@ -1148,6 +1148,52 @@
           </div>
         </article>
 
+        <article class="card reveal" data-delay="0">
+          <div class="card-img" data-placeholder="images/web/coco_link.png">
+            <img src="images/web/coco_link.png" alt="COCO-LINK 操作GUI" width="1280" height="800" loading="lazy" onerror="this.parentNode.classList.add('noimg');this.style.display='none'" />
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">COCO-LINK</h3>
+            <div class="card-title-en">Multi-robot Performance System</div>
+            <p class="card-desc">
+              大学「ロボット創造実験」で開発した、避難所・介護施設向けのパフォーマンスロボットシステム。複数台のロボットが協調して人々を楽しませつつ、物資運搬も担う。シミュレータと実機が同じUDPインターフェースで動くため、シミュレータで作った上位制御がそのまま実機で動く。ワンボタンのシステム同定（不感帯・モータ特性などを推定し、IMC法で速度制御ゲインを設計）も実装。
+            </p>
+            <div class="tags">
+              <span class="tag">Python</span><span class="tag">ESP32</span><span class="tag">ArUco</span><span class="tag">UDP</span><span class="tag">システム同定</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-delay="1">
+          <div class="card-img noimg" data-placeholder="">
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">MySSL</h3>
+            <div class="card-title-en">SSL Software Stack Simulator</div>
+            <p class="card-desc">
+              RoboCup SSL の実機ソフトウェアスタック（SSL-Vision / game-controller / grSim）の役割分担を、1台のPC内で再現する疎結合マルチプロセス対戦環境。vision・simulator・game-controller・robot-controller・GUI の5種のプロセスをUDPのみで連携させ、実機と同じ分離構造を保つ。全Python。
+            </p>
+            <div class="tags">
+              <span class="tag">Python</span><span class="tag">RoboCup SSL</span><span class="tag">UDP</span><span class="tag">Simulation</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-delay="2">
+          <div class="card-img noimg" data-placeholder="">
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Serial Monitor</h3>
+            <div class="card-title-en">Desktop App for Microcontrollers</div>
+            <p class="card-desc">
+              Arduino / STM32 などのマイコンからのシリアルデータをリアルタイムに表示・グラフ化するデスクトップアプリ。複数チャンネル表示、4種の受信モード（テキスト / ラベル付き / CSV / バイナリ）、統計解析、CSV出力に対応。macOS・Windows向けに配布。
+            </p>
+            <div class="tags">
+              <span class="tag">Python</span><span class="tag">Desktop App</span><span class="tag">Serial</span><span class="tag">データ可視化</span>
+            </div>
+          </div>
+        </article>
+
         <article class="card reveal" data-delay="1">
           <div class="card-img portrait" data-placeholder="images/web/disinfectant_stand.jpg">
             <img src="images/web/disinfectant_stand.jpg" alt="足踏み式消毒液スタンド" width="720" height="960" loading="lazy" onerror="this.parentNode.classList.add('noimg');this.style.display='none'" />
@@ -1177,6 +1223,18 @@
       </div>
       <ol class="timeline">
 
+        <li class="award gold reveal">
+          <div class="award-year">2026<small>11月</small></div>
+          <div class="award-card">
+            <span class="award-ico">🥇</span>
+            <div class="award-text">
+              <div class="award-name">MAGP（ミニカー自動運転グランプリ）第4回大会 OPENクラス</div>
+              <div class="award-meta">SURGE Mark.2 で出場 / ベストラップ賞も受賞</div>
+            </div>
+            <div class="award-result">優勝</div>
+          </div>
+        </li>
+
         <li class="award reveal">
           <div class="award-year">2026<small>11月</small></div>
           <div class="award-card">
@@ -1186,6 +1244,18 @@
               <div class="award-meta">SURGE Mark.2 で出場</div>
             </div>
             <div class="award-result">予選 5位通過</div>
+          </div>
+        </li>
+
+        <li class="award reveal" data-delay="1">
+          <div class="award-year">2026<small>6月</small></div>
+          <div class="award-card">
+            <span class="award-ico">🌏</span>
+            <div class="award-text">
+              <div class="award-name">RoboCup 2026 仁川（韓国）— Small Size League DivA</div>
+              <div class="award-meta">立命館大学 Ri-one として出場</div>
+            </div>
+            <div class="award-result">世界大会出場</div>
           </div>
         </li>
 
